@@ -1,0 +1,6 @@
+br\edu\soa\restaurante\soap\PedidoService.class
+br\edu\soa\restaurante\soap\CategoriaServicePortType.class
+br\edu\soa\restaurante\soap\ProdutoService.class
+br\edu\soa\restaurante\soap\CategoriaService.class
+br\edu\soa\restaurante\soap\PedidoServicePortType.class
+br\edu\soa\restaurante\soap\ProdutoServicePortType.class

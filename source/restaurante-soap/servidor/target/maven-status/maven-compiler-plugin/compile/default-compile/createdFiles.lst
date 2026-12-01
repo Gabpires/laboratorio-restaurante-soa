@@ -1,0 +1,10 @@
+br\edu\soa\restaurante\CardapioServlet.class
+br\edu\soa\restaurante\AutenticacaoFilter.class
+br\edu\soa\restaurante\MesaEndpoint.class
+br\edu\soa\restaurante\AutenticacaoFilter$1.class
+br\edu\soa\restaurante\PedidoEndpoint.class
+br\edu\soa\restaurante\ProdutoEndpoint.class
+br\edu\soa\restaurante\Contexto.class
+br\edu\soa\restaurante\SoapDtos.class
+br\edu\soa\restaurante\Acesso.class
+br\edu\soa\restaurante\CategoriaEndpoint.class

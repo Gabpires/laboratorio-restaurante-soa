@@ -1,0 +1,3 @@
+br\edu\soa\restaurante\infraestrutura\MySqlLocalTest.class
+br\edu\soa\restaurante\infraestrutura\ErrosMySqlTest.class
+br\edu\soa\restaurante\infraestrutura\RestauranteBancoTest.class

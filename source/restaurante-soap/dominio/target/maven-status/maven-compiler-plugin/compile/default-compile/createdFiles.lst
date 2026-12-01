@@ -1,0 +1,7 @@
+br\edu\soa\restaurante\dominio\Categoria.class
+br\edu\soa\restaurante\dominio\Pedido.class
+br\edu\soa\restaurante\dominio\Produto.class
+br\edu\soa\restaurante\dominio\SituacaoMesa.class
+br\edu\soa\restaurante\dominio\Mesa.class
+br\edu\soa\restaurante\dominio\SituacaoPedido.class
+br\edu\soa\restaurante\dominio\ItemPedido.class

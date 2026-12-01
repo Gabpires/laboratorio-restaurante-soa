@@ -1,0 +1,7 @@
+br\edu\soa\restaurante\infraestrutura\Credenciais.class
+br\edu\soa\restaurante\infraestrutura\Banco.class
+br\edu\soa\restaurante\infraestrutura\JdbcRepositorio$JdbcSessao.class
+br\edu\soa\restaurante\infraestrutura\QrCode.class
+br\edu\soa\restaurante\infraestrutura\JdbcRepositorio.class
+br\edu\soa\restaurante\infraestrutura\JdbcRepositorio$JdbcSessao$Mapper.class
+br\edu\soa\restaurante\infraestrutura\Banco$SimplesDataSource.class
