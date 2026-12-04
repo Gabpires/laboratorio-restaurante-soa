@@ -22,8 +22,8 @@
   </modules>
   <!-- Valores reutilizáveis. A escrita ${nome} consulta uma propriedade. -->
   <properties>
-    <!-- Compila fontes e APIs para Java 17. Não instala nem seleciona o JDK. -->
-    <maven.compiler.release>17</maven.compiler.release>
+    <!-- Compila fontes e APIs para Java 25. Não instala nem seleciona o JDK. -->
+    <maven.compiler.release>25</maven.compiler.release>
     <!-- Preserva nomes de parâmetros no bytecode para uso por reflexão. -->
     <maven.compiler.parameters>true</maven.compiler.parameters>
     <!-- Padroniza a codificação dos arquivos-fonte, inclusive os acentos. -->

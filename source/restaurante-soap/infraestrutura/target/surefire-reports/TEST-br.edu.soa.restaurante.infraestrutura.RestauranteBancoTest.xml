@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="br.edu.soa.restaurante.infraestrutura.RestauranteBancoTest" time="2.085" tests="18" errors="0" skipped="0" failures="0">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="br.edu.soa.restaurante.infraestrutura.RestauranteBancoTest" time="1.603" tests="18" errors="0" skipped="0" failures="0">
   <properties>
-    <property name="java.specification.version" value="17"/>
+    <property name="java.specification.version" value="25"/>
     <property name="sun.cpu.isalist" value="amd64"/>
     <property name="sun.jnu.encoding" value="Cp1252"/>
     <property name="java.class.path" value="C:\laboratorio-restaurante-soa\source\restaurante-soap\infraestrutura\target\test-classes;C:\laboratorio-restaurante-soa\source\restaurante-soap\infraestrutura\target\classes;C:\laboratorio-restaurante-soa\source\restaurante-soap\aplicacao\target\aplicacao-2.0.0.jar;C:\laboratorio-restaurante-soa\source\restaurante-soap\dominio\target\dominio-2.0.0.jar;C:\Users\gabri\.m2\repository\com\mysql\mysql-connector-j\9.7.0\mysql-connector-j-9.7.0.jar;C:\Users\gabri\.m2\repository\org\flywaydb\flyway-core\11.7.2\flyway-core-11.7.2.jar;C:\Users\gabri\.m2\repository\com\fasterxml\jackson\dataformat\jackson-dataformat-toml\2.21.4\jackson-dataformat-toml-2.21.4.jar;C:\Users\gabri\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.21.4\jackson-databind-2.21.4.jar;C:\Users\gabri\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.21.4\jackson-core-2.21.4.jar;C:\Users\gabri\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.21.4\jackson-datatype-jsr310-2.21.4.jar;C:\Users\gabri\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.21\jackson-annotations-2.21.jar;C:\Users\gabri\.m2\repository\org\flywaydb\flyway-mysql\11.7.2\flyway-mysql-11.7.2.jar;C:\Users\gabri\.m2\repository\com\h2database\h2\2.3.232\h2-2.3.232.jar;C:\Users\gabri\.m2\repository\org\junit\jupiter\junit-jupiter\5.12.2\junit-jupiter-5.12.2.jar;C:\Users\gabri\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.12.2\junit-jupiter-api-5.12.2.jar;C:\Users\gabri\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\gabri\.m2\repository\org\junit\platform\junit-platform-commons\1.12.2\junit-platform-commons-1.12.2.jar;C:\Users\gabri\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\gabri\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.12.2\junit-jupiter-params-5.12.2.jar;C:\Users\gabri\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.12.2\junit-jupiter-engine-5.12.2.jar;C:\Users\gabri\.m2\repository\org\junit\platform\junit-platform-engine\1.12.2\junit-platform-engine-1.12.2.jar;C:\Users\gabri\.m2\repository\com\google\zxing\core\3.5.3\core-3.5.3.jar;C:\Users\gabri\.m2\repository\com\google\zxing\javase\3.5.3\javase-3.5.3.jar;C:\Users\gabri\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\gabri\.m2\repository\com\github\jai-imageio\jai-imageio-core\1.4.0\jai-imageio-core-1.4.0.jar;"/>
@@ -11,361 +11,363 @@
     <property name="java.vendor.url" value="https://adoptium.net/"/>
     <property name="user.timezone" value="America/Sao_Paulo"/>
     <property name="os.name" value="Windows 11"/>
-    <property name="java.vm.specification.version" value="17"/>
+    <property name="java.vm.specification.version" value="25"/>
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="user.country" value="BR"/>
-    <property name="sun.boot.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-17.0.19.10-hotspot\bin"/>
-    <property name="sun.java.command" value="C:\Users\gabri\AppData\Local\Temp\surefire1107547811967206930\surefirebooter-20261130233810028_6.jar C:\Users\gabri\AppData\Local\Temp\surefire1107547811967206930 2026-11-30T23-38-03_642-jvmRun1 surefire-20261130233810028_4tmp surefire_1-20261130233810028_5tmp"/>
+    <property name="sun.boot.library.path" value="C:\Users\gabri\AppData\Local\Programs\Eclipse Adoptium\jdk-25.0.4.101-hotspot\bin"/>
+    <property name="sun.java.command" value="C:\Users\gabri\AppData\Local\Temp\surefire5020286663350773202\surefirebooter-20261204125452765_7.jar C:\Users\gabri\AppData\Local\Temp\surefire5020286663350773202 2026-12-04T12-54-48_072-jvmRun1 surefire-20261204125452765_5tmp surefire_1-20261204125452765_6tmp"/>
     <property name="jdk.debug" value="release"/>
     <property name="surefire.test.class.path" value="C:\laboratorio-restaurante-soa\source\restaurante-soap\infraestrutura\target\test-classes;C:\laboratorio-restaurante-soa\source\restaurante-soap\infraestrutura\target\classes;C:\laboratorio-restaurante-soa\source\restaurante-soap\aplicacao\target\aplicacao-2.0.0.jar;C:\laboratorio-restaurante-soa\source\restaurante-soap\dominio\target\dominio-2.0.0.jar;C:\Users\gabri\.m2\repository\com\mysql\mysql-connector-j\9.7.0\mysql-connector-j-9.7.0.jar;C:\Users\gabri\.m2\repository\org\flywaydb\flyway-core\11.7.2\flyway-core-11.7.2.jar;C:\Users\gabri\.m2\repository\com\fasterxml\jackson\dataformat\jackson-dataformat-toml\2.21.4\jackson-dataformat-toml-2.21.4.jar;C:\Users\gabri\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.21.4\jackson-databind-2.21.4.jar;C:\Users\gabri\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.21.4\jackson-core-2.21.4.jar;C:\Users\gabri\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.21.4\jackson-datatype-jsr310-2.21.4.jar;C:\Users\gabri\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.21\jackson-annotations-2.21.jar;C:\Users\gabri\.m2\repository\org\flywaydb\flyway-mysql\11.7.2\flyway-mysql-11.7.2.jar;C:\Users\gabri\.m2\repository\com\h2database\h2\2.3.232\h2-2.3.232.jar;C:\Users\gabri\.m2\repository\org\junit\jupiter\junit-jupiter\5.12.2\junit-jupiter-5.12.2.jar;C:\Users\gabri\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.12.2\junit-jupiter-api-5.12.2.jar;C:\Users\gabri\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\gabri\.m2\repository\org\junit\platform\junit-platform-commons\1.12.2\junit-platform-commons-1.12.2.jar;C:\Users\gabri\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\gabri\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.12.2\junit-jupiter-params-5.12.2.jar;C:\Users\gabri\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.12.2\junit-jupiter-engine-5.12.2.jar;C:\Users\gabri\.m2\repository\org\junit\platform\junit-platform-engine\1.12.2\junit-platform-engine-1.12.2.jar;C:\Users\gabri\.m2\repository\com\google\zxing\core\3.5.3\core-3.5.3.jar;C:\Users\gabri\.m2\repository\com\google\zxing\javase\3.5.3\javase-3.5.3.jar;C:\Users\gabri\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\gabri\.m2\repository\com\github\jai-imageio\jai-imageio-core\1.4.0\jai-imageio-core-1.4.0.jar;"/>
     <property name="sun.cpu.endian" value="little"/>
     <property name="user.home" value="C:\Users\gabri"/>
     <property name="user.language" value="pt"/>
     <property name="java.specification.vendor" value="Oracle Corporation"/>
-    <property name="java.version.date" value="2026-04-21"/>
-    <property name="java.home" value="C:\Program Files\Eclipse Adoptium\jdk-17.0.19.10-hotspot"/>
+    <property name="java.version.date" value="2026-08-18"/>
+    <property name="java.home" value="C:\Users\gabri\AppData\Local\Programs\Eclipse Adoptium\jdk-25.0.4.101-hotspot"/>
+    <property name="jacoco.skip" value="false"/>
     <property name="file.separator" value="\"/>
-    <property name="style.color" value="always"/>
     <property name="basedir" value="C:\laboratorio-restaurante-soa\source\restaurante-soap\infraestrutura"/>
     <property name="java.vm.compressedOopsMode" value="Zero based"/>
     <property name="line.separator" value="&#10;"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
-    <property name="surefire.real.class.path" value="C:\Users\gabri\AppData\Local\Temp\surefire1107547811967206930\surefirebooter-20261130233810028_6.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\gabri\AppData\Local\Temp\surefire5020286663350773202\surefirebooter-20261204125452765_7.jar"/>
     <property name="user.script" value=""/>
     <property name="polyglot.engine.WarnInterpreterOnly" value="false"/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
-    <property name="java.runtime.version" value="17.0.19+10"/>
+    <property name="java.runtime.version" value="25.0.4.1+1-LTS"/>
     <property name="user.name" value="gabri"/>
+    <property name="stdout.encoding" value="Cp1252"/>
     <property name="path.separator" value=";"/>
     <property name="os.version" value="10.0"/>
     <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
-    <property name="file.encoding" value="Cp1252"/>
+    <property name="file.encoding" value="UTF-8"/>
     <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
-    <property name="java.vendor.version" value="Temurin-17.0.19+10"/>
+    <property name="java.vendor.version" value="Temurin-25.0.4.1+1"/>
     <property name="localRepository" value="C:\Users\gabri\.m2\repository"/>
     <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
     <property name="java.io.tmpdir" value="C:\Users\gabri\AppData\Local\Temp\"/>
-    <property name="java.version" value="17.0.19"/>
+    <property name="java.version" value="25.0.4.1"/>
     <property name="user.dir" value="C:\laboratorio-restaurante-soa\source\restaurante-soap\infraestrutura"/>
     <property name="os.arch" value="amd64"/>
     <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
     <property name="sun.os.patch.level" value=""/>
     <property name="native.encoding" value="Cp1252"/>
-    <property name="java.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-17.0.19.10-hotspot\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:/Eclipse-Enterprise/eclipse//plugins/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_25.0.4.v20260826-0822/jre/bin/server;C:/Eclipse-Enterprise/eclipse//plugins/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_25.0.4.v20260826-0822/jre/bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.19.10-hotspot\bin;C:\Python314\Scripts\;C:\Python314\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files\Git\cmd;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;C:\Program Files\MySQL\MySQL Utilities 1.6\;C:\Program Files\dotnet\;C:\Program Files (x86)\cloudflared\;C:\ProgramData\chocolatey\bin;C:\Program Files\nodejs\;C:\dev\apache-maven-3.10.0\bin;C:\Users\gabri\AppData\Local\Programs\Eclipse Adoptium\jdk-25.0.4.101-hotspot\bin;C:\Users\gabri\.config\herd-lite\bin;C:\Users\gabri\develop\flutter\bin;C:\Users\gabri\AppData\Local\Microsoft\WindowsApps;C:\Users\gabri\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\gabri\AppData\Local\GitHubDesktop\bin;C:\Users\gabri\develop\flutter;C:\xampp\php;C:\Users\gabri\composer;C:\Users\gabri\AppData\Roaming\Composer\vendor\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.19.10-hotspot\\bin;C:\Users\gabri\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;C:\Users\gabri\AppData\Roaming\npm;C:\Eclipse-Enterprise\eclipse;;."/>
+    <property name="java.library.path" value="C:\Users\gabri\AppData\Local\Programs\Eclipse Adoptium\jdk-25.0.4.101-hotspot\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Users\gabri\AppData\Local\Programs\Eclipse Adoptium\jdk-25.0.4.101-hotspot\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.19.10-hotspot\bin;C:\Python314\Scripts\;C:\Python314\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files\Git\cmd;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;C:\Program Files\MySQL\MySQL Utilities 1.6\;C:\Program Files\dotnet\;C:\Program Files (x86)\cloudflared\;C:\ProgramData\chocolatey\bin;C:\Program Files\nodejs\;C:\dev\apache-maven-3.10.0\bin;C:\Users\gabri\AppData\Local\Programs\Eclipse Adoptium\jdk-25.0.4.101-hotspot\bin;C:\Users\gabri\.config\herd-lite\bin;C:\Users\gabri\develop\flutter\bin;C:\Users\gabri\AppData\Local\Microsoft\WindowsApps;C:\Users\gabri\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\gabri\AppData\Local\GitHubDesktop\bin;C:\Users\gabri\develop\flutter;C:\xampp\php;C:\Users\gabri\composer;C:\Users\gabri\AppData\Roaming\Composer\vendor\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.19.10-hotspot\\bin;C:\Users\gabri\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;C:\Users\gabri\AppData\Roaming\npm;C:\Users\gabri\AppData\Roaming\hex\bin;c:\Users\gabri\AppData\Local\Programs\Microsoft VS Code\661626d0e7\resources\app\node_modules.asar.unpacked\@vscode\ripgrep-universal\bin\win32-x64;c:\Users\gabri\AppData\Local\Programs\Microsoft VS Code\661626d0e7\resources\app\node_modules.asar.unpacked\@microsoft\copilot-sdk-win32-x64\ripgrep\bin\win32-x64;."/>
     <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
     <property name="java.vendor" value="Eclipse Adoptium"/>
-    <property name="java.vm.version" value="17.0.19+10"/>
-    <property name="java.specification.maintenance.version" value="1"/>
+    <property name="java.vm.version" value="25.0.4.1+1-LTS"/>
+    <property name="stdin.encoding" value="Cp1252"/>
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
-    <property name="java.class.version" value="61.0"/>
+    <property name="java.class.version" value="69.0"/>
   </properties>
-  <testcase name="categoriaInexistente" classname="br.edu.soa.restaurante.infraestrutura.RestauranteBancoTest" time="1.033">
-    <system-err><![CDATA[nov. 30, 2026 11:38:11 PM org.flywaydb.core.FlywayExecutor execute
-INFORMAÇÕES: Database: jdbc:h2:mem:70f92cc4-3e22-42a8-8837-79f5a835f4d9 (H2 2.3)
-nov. 30, 2026 11:38:11 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory allAppliedMigrations
+  <testcase name="categoriaInexistente" classname="br.edu.soa.restaurante.infraestrutura.RestauranteBancoTest" time="0.777">
+    <system-err><![CDATA[dez. 04, 2026 12:54:54 PM org.flywaydb.core.FlywayExecutor execute
+INFORMAÇÕES: Database: jdbc:h2:mem:075d7969-2215-4659-b859-f1539d33e2bc (H2 2.3)
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory allAppliedMigrations
 INFORMAÇÕES: Schema history table "PUBLIC"."flyway_schema_history" does not exist yet
-nov. 30, 2026 11:38:11 PM org.flywaydb.core.internal.command.DbValidate validate
-INFORMAÇÕES: Successfully validated 1 migration (execution time 00:00.029s)
-nov. 30, 2026 11:38:11 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory create
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.command.DbValidate validate
+INFORMAÇÕES: Successfully validated 1 migration (execution time 00:00.023s)
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory create
 INFORMAÇÕES: Creating Schema History table "PUBLIC"."flyway_schema_history" ...
-nov. 30, 2026 11:38:11 PM org.flywaydb.core.internal.command.DbMigrate migrateGroup
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.command.DbMigrate migrateGroup
 INFORMAÇÕES: Current version of schema "PUBLIC": << Empty Schema >>
-nov. 30, 2026 11:38:11 PM org.flywaydb.core.internal.command.DbMigrate doMigrateGroup
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.command.DbMigrate doMigrateGroup
 INFORMAÇÕES: Migrating schema "PUBLIC" to version "1 - restaurante"
-nov. 30, 2026 11:38:11 PM org.flywaydb.core.internal.command.DbMigrate logSummary
-INFORMAÇÕES: Successfully applied 1 migration to schema "PUBLIC", now at version v1 (execution time 00:00.039s)
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.command.DbMigrate logSummary
+INFORMAÇÕES: Successfully applied 1 migration to schema "PUBLIC", now at version v1 (execution time 00:00.032s)
 ]]></system-err>
   </testcase>
-  <testcase name="concorrenciaNaoAbreDoisPedidos" classname="br.edu.soa.restaurante.infraestrutura.RestauranteBancoTest" time="0.089">
-    <system-err><![CDATA[nov. 30, 2026 11:38:11 PM org.flywaydb.core.FlywayExecutor execute
-INFORMAÇÕES: Database: jdbc:h2:mem:9d5ca47a-aa2f-4ad5-b373-5059c8ad92b0 (H2 2.3)
-nov. 30, 2026 11:38:11 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory allAppliedMigrations
+  <testcase name="concorrenciaNaoAbreDoisPedidos" classname="br.edu.soa.restaurante.infraestrutura.RestauranteBancoTest" time="0.085">
+    <system-err><![CDATA[dez. 04, 2026 12:54:54 PM org.flywaydb.core.FlywayExecutor execute
+INFORMAÇÕES: Database: jdbc:h2:mem:1af9dd78-e4fd-4d8f-8054-8c4d3d4bd47d (H2 2.3)
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory allAppliedMigrations
 INFORMAÇÕES: Schema history table "PUBLIC"."flyway_schema_history" does not exist yet
-nov. 30, 2026 11:38:11 PM org.flywaydb.core.internal.command.DbValidate validate
-INFORMAÇÕES: Successfully validated 1 migration (execution time 00:00.003s)
-nov. 30, 2026 11:38:11 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory create
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.command.DbValidate validate
+INFORMAÇÕES: Successfully validated 1 migration (execution time 00:00.004s)
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory create
 INFORMAÇÕES: Creating Schema History table "PUBLIC"."flyway_schema_history" ...
-nov. 30, 2026 11:38:11 PM org.flywaydb.core.internal.command.DbMigrate migrateGroup
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.command.DbMigrate migrateGroup
 INFORMAÇÕES: Current version of schema "PUBLIC": << Empty Schema >>
-nov. 30, 2026 11:38:11 PM org.flywaydb.core.internal.command.DbMigrate doMigrateGroup
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.command.DbMigrate doMigrateGroup
 INFORMAÇÕES: Migrating schema "PUBLIC" to version "1 - restaurante"
-nov. 30, 2026 11:38:11 PM org.flywaydb.core.internal.command.DbMigrate logSummary
-INFORMAÇÕES: Successfully applied 1 migration to schema "PUBLIC", now at version v1 (execution time 00:00.017s)
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.command.DbMigrate logSummary
+INFORMAÇÕES: Successfully applied 1 migration to schema "PUBLIC", now at version v1 (execution time 00:00.016s)
 ]]></system-err>
   </testcase>
-  <testcase name="subtotalETotalServidor" classname="br.edu.soa.restaurante.infraestrutura.RestauranteBancoTest" time="0.082">
-    <system-err><![CDATA[nov. 30, 2026 11:38:11 PM org.flywaydb.core.FlywayExecutor execute
-INFORMAÇÕES: Database: jdbc:h2:mem:b1f598a6-f441-42cf-9e07-a7d663c3ff88 (H2 2.3)
-nov. 30, 2026 11:38:11 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory allAppliedMigrations
+  <testcase name="subtotalETotalServidor" classname="br.edu.soa.restaurante.infraestrutura.RestauranteBancoTest" time="0.058">
+    <system-err><![CDATA[dez. 04, 2026 12:54:54 PM org.flywaydb.core.FlywayExecutor execute
+INFORMAÇÕES: Database: jdbc:h2:mem:79e07ff0-e727-466d-a921-b72b5cd45ac9 (H2 2.3)
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory allAppliedMigrations
 INFORMAÇÕES: Schema history table "PUBLIC"."flyway_schema_history" does not exist yet
-nov. 30, 2026 11:38:11 PM org.flywaydb.core.internal.command.DbValidate validate
-INFORMAÇÕES: Successfully validated 1 migration (execution time 00:00.003s)
-nov. 30, 2026 11:38:11 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory create
-INFORMAÇÕES: Creating Schema History table "PUBLIC"."flyway_schema_history" ...
-nov. 30, 2026 11:38:11 PM org.flywaydb.core.internal.command.DbMigrate migrateGroup
-INFORMAÇÕES: Current version of schema "PUBLIC": << Empty Schema >>
-nov. 30, 2026 11:38:11 PM org.flywaydb.core.internal.command.DbMigrate doMigrateGroup
-INFORMAÇÕES: Migrating schema "PUBLIC" to version "1 - restaurante"
-nov. 30, 2026 11:38:11 PM org.flywaydb.core.internal.command.DbMigrate logSummary
-INFORMAÇÕES: Successfully applied 1 migration to schema "PUBLIC", now at version v1 (execution time 00:00.017s)
-]]></system-err>
-  </testcase>
-  <testcase name="identidadeEPrecoHistoricoPorInclusao" classname="br.edu.soa.restaurante.infraestrutura.RestauranteBancoTest" time="0.091">
-    <system-err><![CDATA[nov. 30, 2026 11:38:12 PM org.flywaydb.core.FlywayExecutor execute
-INFORMAÇÕES: Database: jdbc:h2:mem:0abf2184-bde2-47d4-ae61-9ae511417073 (H2 2.3)
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory allAppliedMigrations
-INFORMAÇÕES: Schema history table "PUBLIC"."flyway_schema_history" does not exist yet
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbValidate validate
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.command.DbValidate validate
 INFORMAÇÕES: Successfully validated 1 migration (execution time 00:00.002s)
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory create
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory create
 INFORMAÇÕES: Creating Schema History table "PUBLIC"."flyway_schema_history" ...
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbMigrate migrateGroup
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.command.DbMigrate migrateGroup
 INFORMAÇÕES: Current version of schema "PUBLIC": << Empty Schema >>
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbMigrate doMigrateGroup
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.command.DbMigrate doMigrateGroup
 INFORMAÇÕES: Migrating schema "PUBLIC" to version "1 - restaurante"
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbMigrate logSummary
-INFORMAÇÕES: Successfully applied 1 migration to schema "PUBLIC", now at version v1 (execution time 00:00.014s)
-]]></system-err>
-  </testcase>
-  <testcase name="contaExemplo149" classname="br.edu.soa.restaurante.infraestrutura.RestauranteBancoTest" time="0.068">
-    <system-err><![CDATA[nov. 30, 2026 11:38:12 PM org.flywaydb.core.FlywayExecutor execute
-INFORMAÇÕES: Database: jdbc:h2:mem:8f2b3a19-b9c8-4716-bc85-9257107f272b (H2 2.3)
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory allAppliedMigrations
-INFORMAÇÕES: Schema history table "PUBLIC"."flyway_schema_history" does not exist yet
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbValidate validate
-INFORMAÇÕES: Successfully validated 1 migration (execution time 00:00.003s)
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory create
-INFORMAÇÕES: Creating Schema History table "PUBLIC"."flyway_schema_history" ...
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbMigrate migrateGroup
-INFORMAÇÕES: Current version of schema "PUBLIC": << Empty Schema >>
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbMigrate doMigrateGroup
-INFORMAÇÕES: Migrating schema "PUBLIC" to version "1 - restaurante"
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbMigrate logSummary
-INFORMAÇÕES: Successfully applied 1 migration to schema "PUBLIC", now at version v1 (execution time 00:00.013s)
-]]></system-err>
-  </testcase>
-  <testcase name="abrirPedidoOcupaMesaEAssocia" classname="br.edu.soa.restaurante.infraestrutura.RestauranteBancoTest" time="0.059">
-    <system-err><![CDATA[nov. 30, 2026 11:38:12 PM org.flywaydb.core.FlywayExecutor execute
-INFORMAÇÕES: Database: jdbc:h2:mem:760abd21-f2b0-492e-8fab-517fa24c1fbc (H2 2.3)
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory allAppliedMigrations
-INFORMAÇÕES: Schema history table "PUBLIC"."flyway_schema_history" does not exist yet
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbValidate validate
-INFORMAÇÕES: Successfully validated 1 migration (execution time 00:00.002s)
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory create
-INFORMAÇÕES: Creating Schema History table "PUBLIC"."flyway_schema_history" ...
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbMigrate migrateGroup
-INFORMAÇÕES: Current version of schema "PUBLIC": << Empty Schema >>
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbMigrate doMigrateGroup
-INFORMAÇÕES: Migrating schema "PUBLIC" to version "1 - restaurante"
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbMigrate logSummary
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.command.DbMigrate logSummary
 INFORMAÇÕES: Successfully applied 1 migration to schema "PUBLIC", now at version v1 (execution time 00:00.010s)
 ]]></system-err>
   </testcase>
-  <testcase name="cancelarPreservaHistorico" classname="br.edu.soa.restaurante.infraestrutura.RestauranteBancoTest" time="0.058">
-    <system-err><![CDATA[nov. 30, 2026 11:38:12 PM org.flywaydb.core.FlywayExecutor execute
-INFORMAÇÕES: Database: jdbc:h2:mem:8c28f2c2-5569-4658-8966-a27754c910b5 (H2 2.3)
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory allAppliedMigrations
+  <testcase name="identidadeEPrecoHistoricoPorInclusao" classname="br.edu.soa.restaurante.infraestrutura.RestauranteBancoTest" time="0.055">
+    <system-err><![CDATA[dez. 04, 2026 12:54:54 PM org.flywaydb.core.FlywayExecutor execute
+INFORMAÇÕES: Database: jdbc:h2:mem:4d081ce4-4569-486f-971c-4cf98e3462eb (H2 2.3)
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory allAppliedMigrations
 INFORMAÇÕES: Schema history table "PUBLIC"."flyway_schema_history" does not exist yet
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbValidate validate
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.command.DbValidate validate
 INFORMAÇÕES: Successfully validated 1 migration (execution time 00:00.002s)
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory create
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory create
 INFORMAÇÕES: Creating Schema History table "PUBLIC"."flyway_schema_history" ...
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbMigrate migrateGroup
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.command.DbMigrate migrateGroup
 INFORMAÇÕES: Current version of schema "PUBLIC": << Empty Schema >>
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbMigrate doMigrateGroup
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.command.DbMigrate doMigrateGroup
 INFORMAÇÕES: Migrating schema "PUBLIC" to version "1 - restaurante"
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbMigrate logSummary
-INFORMAÇÕES: Successfully applied 1 migration to schema "PUBLIC", now at version v1 (execution time 00:00.009s)
-]]></system-err>
-  </testcase>
-  <testcase name="fecharLiberaMesaEImpedeAlteracao" classname="br.edu.soa.restaurante.infraestrutura.RestauranteBancoTest" time="0.07">
-    <system-err><![CDATA[nov. 30, 2026 11:38:12 PM org.flywaydb.core.FlywayExecutor execute
-INFORMAÇÕES: Database: jdbc:h2:mem:215383c2-3a33-4ac6-bdd1-e0f894c528f6 (H2 2.3)
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory allAppliedMigrations
-INFORMAÇÕES: Schema history table "PUBLIC"."flyway_schema_history" does not exist yet
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbValidate validate
-INFORMAÇÕES: Successfully validated 1 migration (execution time 00:00.003s)
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory create
-INFORMAÇÕES: Creating Schema History table "PUBLIC"."flyway_schema_history" ...
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbMigrate migrateGroup
-INFORMAÇÕES: Current version of schema "PUBLIC": << Empty Schema >>
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbMigrate doMigrateGroup
-INFORMAÇÕES: Migrating schema "PUBLIC" to version "1 - restaurante"
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbMigrate logSummary
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.command.DbMigrate logSummary
 INFORMAÇÕES: Successfully applied 1 migration to schema "PUBLIC", now at version v1 (execution time 00:00.011s)
 ]]></system-err>
   </testcase>
-  <testcase name="exclusaoPreservaHistorico" classname="br.edu.soa.restaurante.infraestrutura.RestauranteBancoTest" time="0.071">
-    <system-err><![CDATA[nov. 30, 2026 11:38:12 PM org.flywaydb.core.FlywayExecutor execute
-INFORMAÇÕES: Database: jdbc:h2:mem:4b9dbf50-0dae-4104-ba41-e6c24f070ad9 (H2 2.3)
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory allAppliedMigrations
+  <testcase name="contaExemplo149" classname="br.edu.soa.restaurante.infraestrutura.RestauranteBancoTest" time="0.05">
+    <system-err><![CDATA[dez. 04, 2026 12:54:54 PM org.flywaydb.core.FlywayExecutor execute
+INFORMAÇÕES: Database: jdbc:h2:mem:f20aa523-b017-485e-9d8d-964abe496ab1 (H2 2.3)
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory allAppliedMigrations
 INFORMAÇÕES: Schema history table "PUBLIC"."flyway_schema_history" does not exist yet
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbValidate validate
-INFORMAÇÕES: Successfully validated 1 migration (execution time 00:00.010s)
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory create
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.command.DbValidate validate
+INFORMAÇÕES: Successfully validated 1 migration (execution time 00:00.001s)
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory create
 INFORMAÇÕES: Creating Schema History table "PUBLIC"."flyway_schema_history" ...
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbMigrate migrateGroup
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.command.DbMigrate migrateGroup
 INFORMAÇÕES: Current version of schema "PUBLIC": << Empty Schema >>
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbMigrate doMigrateGroup
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.command.DbMigrate doMigrateGroup
 INFORMAÇÕES: Migrating schema "PUBLIC" to version "1 - restaurante"
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbMigrate logSummary
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.command.DbMigrate logSummary
+INFORMAÇÕES: Successfully applied 1 migration to schema "PUBLIC", now at version v1 (execution time 00:00.008s)
+]]></system-err>
+  </testcase>
+  <testcase name="abrirPedidoOcupaMesaEAssocia" classname="br.edu.soa.restaurante.infraestrutura.RestauranteBancoTest" time="0.041">
+    <system-err><![CDATA[dez. 04, 2026 12:54:54 PM org.flywaydb.core.FlywayExecutor execute
+INFORMAÇÕES: Database: jdbc:h2:mem:3ed60eea-9dfa-4612-a63a-cc23098a1052 (H2 2.3)
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory allAppliedMigrations
+INFORMAÇÕES: Schema history table "PUBLIC"."flyway_schema_history" does not exist yet
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.command.DbValidate validate
+INFORMAÇÕES: Successfully validated 1 migration (execution time 00:00.001s)
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory create
+INFORMAÇÕES: Creating Schema History table "PUBLIC"."flyway_schema_history" ...
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.command.DbMigrate migrateGroup
+INFORMAÇÕES: Current version of schema "PUBLIC": << Empty Schema >>
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.command.DbMigrate doMigrateGroup
+INFORMAÇÕES: Migrating schema "PUBLIC" to version "1 - restaurante"
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.command.DbMigrate logSummary
+INFORMAÇÕES: Successfully applied 1 migration to schema "PUBLIC", now at version v1 (execution time 00:00.008s)
+]]></system-err>
+  </testcase>
+  <testcase name="cancelarPreservaHistorico" classname="br.edu.soa.restaurante.infraestrutura.RestauranteBancoTest" time="0.048">
+    <system-err><![CDATA[dez. 04, 2026 12:54:54 PM org.flywaydb.core.FlywayExecutor execute
+INFORMAÇÕES: Database: jdbc:h2:mem:3374be87-11fa-46a3-96e6-02f0ba48c718 (H2 2.3)
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory allAppliedMigrations
+INFORMAÇÕES: Schema history table "PUBLIC"."flyway_schema_history" does not exist yet
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.command.DbValidate validate
+INFORMAÇÕES: Successfully validated 1 migration (execution time 00:00.002s)
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory create
+INFORMAÇÕES: Creating Schema History table "PUBLIC"."flyway_schema_history" ...
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.command.DbMigrate migrateGroup
+INFORMAÇÕES: Current version of schema "PUBLIC": << Empty Schema >>
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.command.DbMigrate doMigrateGroup
+INFORMAÇÕES: Migrating schema "PUBLIC" to version "1 - restaurante"
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.command.DbMigrate logSummary
 INFORMAÇÕES: Successfully applied 1 migration to schema "PUBLIC", now at version v1 (execution time 00:00.009s)
 ]]></system-err>
   </testcase>
-  <testcase name="falhaDeConexaoNaoExpoeDetalhes" classname="br.edu.soa.restaurante.infraestrutura.RestauranteBancoTest" time="0.056">
-    <system-err><![CDATA[nov. 30, 2026 11:38:12 PM org.flywaydb.core.FlywayExecutor execute
-INFORMAÇÕES: Database: jdbc:h2:mem:8f25e76f-0e4f-4cb5-b1f9-0ea093716891 (H2 2.3)
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory allAppliedMigrations
+  <testcase name="fecharLiberaMesaEImpedeAlteracao" classname="br.edu.soa.restaurante.infraestrutura.RestauranteBancoTest" time="0.066">
+    <system-err><![CDATA[dez. 04, 2026 12:54:54 PM org.flywaydb.core.FlywayExecutor execute
+INFORMAÇÕES: Database: jdbc:h2:mem:14048924-04e4-4571-8330-b7f56c1a746e (H2 2.3)
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory allAppliedMigrations
 INFORMAÇÕES: Schema history table "PUBLIC"."flyway_schema_history" does not exist yet
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbValidate validate
-INFORMAÇÕES: Successfully validated 1 migration (execution time 00:00.002s)
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory create
-INFORMAÇÕES: Creating Schema History table "PUBLIC"."flyway_schema_history" ...
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbMigrate migrateGroup
-INFORMAÇÕES: Current version of schema "PUBLIC": << Empty Schema >>
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbMigrate doMigrateGroup
-INFORMAÇÕES: Migrating schema "PUBLIC" to version "1 - restaurante"
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbMigrate logSummary
-INFORMAÇÕES: Successfully applied 1 migration to schema "PUBLIC", now at version v1 (execution time 00:00.015s)
-nov. 30, 2026 11:38:12 PM br.edu.soa.restaurante.infraestrutura.JdbcRepositorio falhaSql
-GRAVE: Falha de persistência; SQLState=90146, código=90.146
-]]></system-err>
-  </testcase>
-  <testcase name="vazioSomentePodeSerCancelado" classname="br.edu.soa.restaurante.infraestrutura.RestauranteBancoTest" time="0.046">
-    <system-err><![CDATA[nov. 30, 2026 11:38:12 PM org.flywaydb.core.FlywayExecutor execute
-INFORMAÇÕES: Database: jdbc:h2:mem:c55ea2f3-ca1d-4e2f-b985-7ba974ff0a6c (H2 2.3)
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory allAppliedMigrations
-INFORMAÇÕES: Schema history table "PUBLIC"."flyway_schema_history" does not exist yet
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbValidate validate
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.command.DbValidate validate
 INFORMAÇÕES: Successfully validated 1 migration (execution time 00:00.003s)
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory create
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory create
 INFORMAÇÕES: Creating Schema History table "PUBLIC"."flyway_schema_history" ...
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbMigrate migrateGroup
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.command.DbMigrate migrateGroup
 INFORMAÇÕES: Current version of schema "PUBLIC": << Empty Schema >>
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbMigrate doMigrateGroup
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.command.DbMigrate doMigrateGroup
 INFORMAÇÕES: Migrating schema "PUBLIC" to version "1 - restaurante"
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbMigrate logSummary
-INFORMAÇÕES: Successfully applied 1 migration to schema "PUBLIC", now at version v1 (execution time 00:00.007s)
-]]></system-err>
-  </testcase>
-  <testcase name="quantidadeERemocao" classname="br.edu.soa.restaurante.infraestrutura.RestauranteBancoTest" time="0.049">
-    <system-err><![CDATA[nov. 30, 2026 11:38:12 PM org.flywaydb.core.FlywayExecutor execute
-INFORMAÇÕES: Database: jdbc:h2:mem:17c62e7b-6d96-46f0-bd53-093b19dce893 (H2 2.3)
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory allAppliedMigrations
-INFORMAÇÕES: Schema history table "PUBLIC"."flyway_schema_history" does not exist yet
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbValidate validate
-INFORMAÇÕES: Successfully validated 1 migration (execution time 00:00.002s)
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory create
-INFORMAÇÕES: Creating Schema History table "PUBLIC"."flyway_schema_history" ...
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbMigrate migrateGroup
-INFORMAÇÕES: Current version of schema "PUBLIC": << Empty Schema >>
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbMigrate doMigrateGroup
-INFORMAÇÕES: Migrating schema "PUBLIC" to version "1 - restaurante"
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbMigrate logSummary
-INFORMAÇÕES: Successfully applied 1 migration to schema "PUBLIC", now at version v1 (execution time 00:00.014s)
-]]></system-err>
-  </testcase>
-  <testcase name="indisponivelNaoEntraEmPedido" classname="br.edu.soa.restaurante.infraestrutura.RestauranteBancoTest" time="0.051">
-    <system-err><![CDATA[nov. 30, 2026 11:38:12 PM org.flywaydb.core.FlywayExecutor execute
-INFORMAÇÕES: Database: jdbc:h2:mem:88ff6d53-bb73-422f-9309-0ebd8d67512b (H2 2.3)
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory allAppliedMigrations
-INFORMAÇÕES: Schema history table "PUBLIC"."flyway_schema_history" does not exist yet
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbValidate validate
-INFORMAÇÕES: Successfully validated 1 migration (execution time 00:00.002s)
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory create
-INFORMAÇÕES: Creating Schema History table "PUBLIC"."flyway_schema_history" ...
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbMigrate migrateGroup
-INFORMAÇÕES: Current version of schema "PUBLIC": << Empty Schema >>
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbMigrate doMigrateGroup
-INFORMAÇÕES: Migrating schema "PUBLIC" to version "1 - restaurante"
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbMigrate logSummary
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.command.DbMigrate logSummary
 INFORMAÇÕES: Successfully applied 1 migration to schema "PUBLIC", now at version v1 (execution time 00:00.010s)
 ]]></system-err>
   </testcase>
-  <testcase name="rollbackUnidadeDeTrabalho" classname="br.edu.soa.restaurante.infraestrutura.RestauranteBancoTest" time="0.042">
-    <system-err><![CDATA[nov. 30, 2026 11:38:12 PM org.flywaydb.core.FlywayExecutor execute
-INFORMAÇÕES: Database: jdbc:h2:mem:bc4047d6-d81a-45b9-ab33-6d5217ced91e (H2 2.3)
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory allAppliedMigrations
+  <testcase name="exclusaoPreservaHistorico" classname="br.edu.soa.restaurante.infraestrutura.RestauranteBancoTest" time="0.079">
+    <system-err><![CDATA[dez. 04, 2026 12:54:54 PM org.flywaydb.core.FlywayExecutor execute
+INFORMAÇÕES: Database: jdbc:h2:mem:d252cd06-acec-4a3e-9bd5-2980620bfb77 (H2 2.3)
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory allAppliedMigrations
 INFORMAÇÕES: Schema history table "PUBLIC"."flyway_schema_history" does not exist yet
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbValidate validate
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.command.DbValidate validate
 INFORMAÇÕES: Successfully validated 1 migration (execution time 00:00.002s)
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory create
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory create
 INFORMAÇÕES: Creating Schema History table "PUBLIC"."flyway_schema_history" ...
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbMigrate migrateGroup
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.command.DbMigrate migrateGroup
 INFORMAÇÕES: Current version of schema "PUBLIC": << Empty Schema >>
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbMigrate doMigrateGroup
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.command.DbMigrate doMigrateGroup
 INFORMAÇÕES: Migrating schema "PUBLIC" to version "1 - restaurante"
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbMigrate logSummary
-INFORMAÇÕES: Successfully applied 1 migration to schema "PUBLIC", now at version v1 (execution time 00:00.008s)
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.command.DbMigrate logSummary
+INFORMAÇÕES: Successfully applied 1 migration to schema "PUBLIC", now at version v1 (execution time 00:00.023s)
 ]]></system-err>
   </testcase>
-  <testcase name="categoriaInativaSaiDoCardapioENaoAceitaItens" classname="br.edu.soa.restaurante.infraestrutura.RestauranteBancoTest" time="0.063">
-    <system-err><![CDATA[nov. 30, 2026 11:38:12 PM org.flywaydb.core.FlywayExecutor execute
-INFORMAÇÕES: Database: jdbc:h2:mem:4ab74a56-d062-49b5-b128-f36369d7e539 (H2 2.3)
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory allAppliedMigrations
+  <testcase name="falhaDeConexaoNaoExpoeDetalhes" classname="br.edu.soa.restaurante.infraestrutura.RestauranteBancoTest" time="0.059">
+    <system-err><![CDATA[dez. 04, 2026 12:54:54 PM org.flywaydb.core.FlywayExecutor execute
+INFORMAÇÕES: Database: jdbc:h2:mem:a7e41a8f-fdb5-4f85-9aa5-52f03f8f4925 (H2 2.3)
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory allAppliedMigrations
 INFORMAÇÕES: Schema history table "PUBLIC"."flyway_schema_history" does not exist yet
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbValidate validate
-INFORMAÇÕES: Successfully validated 1 migration (execution time 00:00.003s)
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory create
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.command.DbValidate validate
+INFORMAÇÕES: Successfully validated 1 migration (execution time 00:00.002s)
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory create
 INFORMAÇÕES: Creating Schema History table "PUBLIC"."flyway_schema_history" ...
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbMigrate migrateGroup
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.command.DbMigrate migrateGroup
 INFORMAÇÕES: Current version of schema "PUBLIC": << Empty Schema >>
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbMigrate doMigrateGroup
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.command.DbMigrate doMigrateGroup
 INFORMAÇÕES: Migrating schema "PUBLIC" to version "1 - restaurante"
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbMigrate logSummary
-INFORMAÇÕES: Successfully applied 1 migration to schema "PUBLIC", now at version v1 (execution time 00:00.008s)
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.command.DbMigrate logSummary
+INFORMAÇÕES: Successfully applied 1 migration to schema "PUBLIC", now at version v1 (execution time 00:00.012s)
+dez. 04, 2026 12:54:54 PM br.edu.soa.restaurante.infraestrutura.JdbcRepositorio falhaSql
+GRAVE: Falha de persistência; SQLState=90146, código=90.146
 ]]></system-err>
   </testcase>
-  <testcase name="itemDeOutroPedidoNaoPodeSerAlterado" classname="br.edu.soa.restaurante.infraestrutura.RestauranteBancoTest" time="0.049">
-    <system-err><![CDATA[nov. 30, 2026 11:38:12 PM org.flywaydb.core.FlywayExecutor execute
-INFORMAÇÕES: Database: jdbc:h2:mem:6b777798-d8ca-43dd-b00d-64ddec738d0a (H2 2.3)
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory allAppliedMigrations
+  <testcase name="vazioSomentePodeSerCancelado" classname="br.edu.soa.restaurante.infraestrutura.RestauranteBancoTest" time="0.037">
+    <system-err><![CDATA[dez. 04, 2026 12:54:54 PM org.flywaydb.core.FlywayExecutor execute
+INFORMAÇÕES: Database: jdbc:h2:mem:36b9883e-9815-4e05-ac5e-1dabe6784be6 (H2 2.3)
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory allAppliedMigrations
 INFORMAÇÕES: Schema history table "PUBLIC"."flyway_schema_history" does not exist yet
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbValidate validate
-INFORMAÇÕES: Successfully validated 1 migration (execution time 00:00.002s)
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory create
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.command.DbValidate validate
+INFORMAÇÕES: Successfully validated 1 migration (execution time 00:00.001s)
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory create
 INFORMAÇÕES: Creating Schema History table "PUBLIC"."flyway_schema_history" ...
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbMigrate migrateGroup
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.command.DbMigrate migrateGroup
 INFORMAÇÕES: Current version of schema "PUBLIC": << Empty Schema >>
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbMigrate doMigrateGroup
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.command.DbMigrate doMigrateGroup
 INFORMAÇÕES: Migrating schema "PUBLIC" to version "1 - restaurante"
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbMigrate logSummary
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.command.DbMigrate logSummary
 INFORMAÇÕES: Successfully applied 1 migration to schema "PUBLIC", now at version v1 (execution time 00:00.006s)
 ]]></system-err>
   </testcase>
-  <testcase name="cadastrosEConsultas" classname="br.edu.soa.restaurante.infraestrutura.RestauranteBancoTest" time="0.046">
-    <system-err><![CDATA[nov. 30, 2026 11:38:12 PM org.flywaydb.core.FlywayExecutor execute
-INFORMAÇÕES: Database: jdbc:h2:mem:1af1a65c-5be8-480b-a001-313e3761e248 (H2 2.3)
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory allAppliedMigrations
+  <testcase name="quantidadeERemocao" classname="br.edu.soa.restaurante.infraestrutura.RestauranteBancoTest" time="0.038">
+    <system-err><![CDATA[dez. 04, 2026 12:54:54 PM org.flywaydb.core.FlywayExecutor execute
+INFORMAÇÕES: Database: jdbc:h2:mem:1c438f6c-2fac-46c5-8cb7-9db95568be28 (H2 2.3)
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory allAppliedMigrations
 INFORMAÇÕES: Schema history table "PUBLIC"."flyway_schema_history" does not exist yet
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbValidate validate
-INFORMAÇÕES: Successfully validated 1 migration (execution time 00:00.003s)
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory create
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.command.DbValidate validate
+INFORMAÇÕES: Successfully validated 1 migration (execution time 00:00.001s)
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory create
 INFORMAÇÕES: Creating Schema History table "PUBLIC"."flyway_schema_history" ...
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbMigrate migrateGroup
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.command.DbMigrate migrateGroup
 INFORMAÇÕES: Current version of schema "PUBLIC": << Empty Schema >>
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbMigrate doMigrateGroup
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.command.DbMigrate doMigrateGroup
 INFORMAÇÕES: Migrating schema "PUBLIC" to version "1 - restaurante"
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbMigrate logSummary
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.command.DbMigrate logSummary
+INFORMAÇÕES: Successfully applied 1 migration to schema "PUBLIC", now at version v1 (execution time 00:00.008s)
+]]></system-err>
+  </testcase>
+  <testcase name="indisponivelNaoEntraEmPedido" classname="br.edu.soa.restaurante.infraestrutura.RestauranteBancoTest" time="0.039">
+    <system-err><![CDATA[dez. 04, 2026 12:54:54 PM org.flywaydb.core.FlywayExecutor execute
+INFORMAÇÕES: Database: jdbc:h2:mem:c2c90175-484f-48af-b419-0a9f55733548 (H2 2.3)
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory allAppliedMigrations
+INFORMAÇÕES: Schema history table "PUBLIC"."flyway_schema_history" does not exist yet
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.command.DbValidate validate
+INFORMAÇÕES: Successfully validated 1 migration (execution time 00:00.001s)
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory create
+INFORMAÇÕES: Creating Schema History table "PUBLIC"."flyway_schema_history" ...
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.command.DbMigrate migrateGroup
+INFORMAÇÕES: Current version of schema "PUBLIC": << Empty Schema >>
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.command.DbMigrate doMigrateGroup
+INFORMAÇÕES: Migrating schema "PUBLIC" to version "1 - restaurante"
+dez. 04, 2026 12:54:54 PM org.flywaydb.core.internal.command.DbMigrate logSummary
+INFORMAÇÕES: Successfully applied 1 migration to schema "PUBLIC", now at version v1 (execution time 00:00.006s)
+]]></system-err>
+  </testcase>
+  <testcase name="rollbackUnidadeDeTrabalho" classname="br.edu.soa.restaurante.infraestrutura.RestauranteBancoTest" time="0.034">
+    <system-err><![CDATA[dez. 04, 2026 12:54:55 PM org.flywaydb.core.FlywayExecutor execute
+INFORMAÇÕES: Database: jdbc:h2:mem:4086e3bf-d6de-4d92-a65f-72ff746b170b (H2 2.3)
+dez. 04, 2026 12:54:55 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory allAppliedMigrations
+INFORMAÇÕES: Schema history table "PUBLIC"."flyway_schema_history" does not exist yet
+dez. 04, 2026 12:54:55 PM org.flywaydb.core.internal.command.DbValidate validate
+INFORMAÇÕES: Successfully validated 1 migration (execution time 00:00.001s)
+dez. 04, 2026 12:54:55 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory create
+INFORMAÇÕES: Creating Schema History table "PUBLIC"."flyway_schema_history" ...
+dez. 04, 2026 12:54:55 PM org.flywaydb.core.internal.command.DbMigrate migrateGroup
+INFORMAÇÕES: Current version of schema "PUBLIC": << Empty Schema >>
+dez. 04, 2026 12:54:55 PM org.flywaydb.core.internal.command.DbMigrate doMigrateGroup
+INFORMAÇÕES: Migrating schema "PUBLIC" to version "1 - restaurante"
+dez. 04, 2026 12:54:55 PM org.flywaydb.core.internal.command.DbMigrate logSummary
 INFORMAÇÕES: Successfully applied 1 migration to schema "PUBLIC", now at version v1 (execution time 00:00.007s)
 ]]></system-err>
   </testcase>
-  <testcase name="numeroDuplicado" classname="br.edu.soa.restaurante.infraestrutura.RestauranteBancoTest" time="0.049">
-    <system-err><![CDATA[nov. 30, 2026 11:38:12 PM org.flywaydb.core.FlywayExecutor execute
-INFORMAÇÕES: Database: jdbc:h2:mem:28cc1d7e-0d8e-4bd7-94c3-11165f5c7043 (H2 2.3)
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory allAppliedMigrations
+  <testcase name="categoriaInativaSaiDoCardapioENaoAceitaItens" classname="br.edu.soa.restaurante.infraestrutura.RestauranteBancoTest" time="0.033">
+    <system-err><![CDATA[dez. 04, 2026 12:54:55 PM org.flywaydb.core.FlywayExecutor execute
+INFORMAÇÕES: Database: jdbc:h2:mem:217d8e0a-f9d3-4ebb-9747-0c6a29c65506 (H2 2.3)
+dez. 04, 2026 12:54:55 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory allAppliedMigrations
 INFORMAÇÕES: Schema history table "PUBLIC"."flyway_schema_history" does not exist yet
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbValidate validate
-INFORMAÇÕES: Successfully validated 1 migration (execution time 00:00.003s)
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory create
+dez. 04, 2026 12:54:55 PM org.flywaydb.core.internal.command.DbValidate validate
+INFORMAÇÕES: Successfully validated 1 migration (execution time 00:00.001s)
+dez. 04, 2026 12:54:55 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory create
 INFORMAÇÕES: Creating Schema History table "PUBLIC"."flyway_schema_history" ...
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbMigrate migrateGroup
+dez. 04, 2026 12:54:55 PM org.flywaydb.core.internal.command.DbMigrate migrateGroup
 INFORMAÇÕES: Current version of schema "PUBLIC": << Empty Schema >>
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbMigrate doMigrateGroup
+dez. 04, 2026 12:54:55 PM org.flywaydb.core.internal.command.DbMigrate doMigrateGroup
 INFORMAÇÕES: Migrating schema "PUBLIC" to version "1 - restaurante"
-nov. 30, 2026 11:38:12 PM org.flywaydb.core.internal.command.DbMigrate logSummary
-INFORMAÇÕES: Successfully applied 1 migration to schema "PUBLIC", now at version v1 (execution time 00:00.012s)
+dez. 04, 2026 12:54:55 PM org.flywaydb.core.internal.command.DbMigrate logSummary
+INFORMAÇÕES: Successfully applied 1 migration to schema "PUBLIC", now at version v1 (execution time 00:00.005s)
+]]></system-err>
+  </testcase>
+  <testcase name="itemDeOutroPedidoNaoPodeSerAlterado" classname="br.edu.soa.restaurante.infraestrutura.RestauranteBancoTest" time="0.031">
+    <system-err><![CDATA[dez. 04, 2026 12:54:55 PM org.flywaydb.core.FlywayExecutor execute
+INFORMAÇÕES: Database: jdbc:h2:mem:7137df46-1d34-4f7c-bd69-7c9502bede3a (H2 2.3)
+dez. 04, 2026 12:54:55 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory allAppliedMigrations
+INFORMAÇÕES: Schema history table "PUBLIC"."flyway_schema_history" does not exist yet
+dez. 04, 2026 12:54:55 PM org.flywaydb.core.internal.command.DbValidate validate
+INFORMAÇÕES: Successfully validated 1 migration (execution time 00:00.001s)
+dez. 04, 2026 12:54:55 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory create
+INFORMAÇÕES: Creating Schema History table "PUBLIC"."flyway_schema_history" ...
+dez. 04, 2026 12:54:55 PM org.flywaydb.core.internal.command.DbMigrate migrateGroup
+INFORMAÇÕES: Current version of schema "PUBLIC": << Empty Schema >>
+dez. 04, 2026 12:54:55 PM org.flywaydb.core.internal.command.DbMigrate doMigrateGroup
+INFORMAÇÕES: Migrating schema "PUBLIC" to version "1 - restaurante"
+dez. 04, 2026 12:54:55 PM org.flywaydb.core.internal.command.DbMigrate logSummary
+INFORMAÇÕES: Successfully applied 1 migration to schema "PUBLIC", now at version v1 (execution time 00:00.004s)
+]]></system-err>
+  </testcase>
+  <testcase name="cadastrosEConsultas" classname="br.edu.soa.restaurante.infraestrutura.RestauranteBancoTest" time="0.029">
+    <system-err><![CDATA[dez. 04, 2026 12:54:55 PM org.flywaydb.core.FlywayExecutor execute
+INFORMAÇÕES: Database: jdbc:h2:mem:8f24a57b-3a23-4cec-a9da-4aeabf2e6986 (H2 2.3)
+dez. 04, 2026 12:54:55 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory allAppliedMigrations
+INFORMAÇÕES: Schema history table "PUBLIC"."flyway_schema_history" does not exist yet
+dez. 04, 2026 12:54:55 PM org.flywaydb.core.internal.command.DbValidate validate
+INFORMAÇÕES: Successfully validated 1 migration (execution time 00:00.001s)
+dez. 04, 2026 12:54:55 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory create
+INFORMAÇÕES: Creating Schema History table "PUBLIC"."flyway_schema_history" ...
+dez. 04, 2026 12:54:55 PM org.flywaydb.core.internal.command.DbMigrate migrateGroup
+INFORMAÇÕES: Current version of schema "PUBLIC": << Empty Schema >>
+dez. 04, 2026 12:54:55 PM org.flywaydb.core.internal.command.DbMigrate doMigrateGroup
+INFORMAÇÕES: Migrating schema "PUBLIC" to version "1 - restaurante"
+dez. 04, 2026 12:54:55 PM org.flywaydb.core.internal.command.DbMigrate logSummary
+INFORMAÇÕES: Successfully applied 1 migration to schema "PUBLIC", now at version v1 (execution time 00:00.005s)
+]]></system-err>
+  </testcase>
+  <testcase name="numeroDuplicado" classname="br.edu.soa.restaurante.infraestrutura.RestauranteBancoTest" time="0.027">
+    <system-err><![CDATA[dez. 04, 2026 12:54:55 PM org.flywaydb.core.FlywayExecutor execute
+INFORMAÇÕES: Database: jdbc:h2:mem:055e586c-d714-4df0-82aa-763cacf2aeb9 (H2 2.3)
+dez. 04, 2026 12:54:55 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory allAppliedMigrations
+INFORMAÇÕES: Schema history table "PUBLIC"."flyway_schema_history" does not exist yet
+dez. 04, 2026 12:54:55 PM org.flywaydb.core.internal.command.DbValidate validate
+INFORMAÇÕES: Successfully validated 1 migration (execution time 00:00.001s)
+dez. 04, 2026 12:54:55 PM org.flywaydb.core.internal.schemahistory.JdbcTableSchemaHistory create
+INFORMAÇÕES: Creating Schema History table "PUBLIC"."flyway_schema_history" ...
+dez. 04, 2026 12:54:55 PM org.flywaydb.core.internal.command.DbMigrate migrateGroup
+INFORMAÇÕES: Current version of schema "PUBLIC": << Empty Schema >>
+dez. 04, 2026 12:54:55 PM org.flywaydb.core.internal.command.DbMigrate doMigrateGroup
+INFORMAÇÕES: Migrating schema "PUBLIC" to version "1 - restaurante"
+dez. 04, 2026 12:54:55 PM org.flywaydb.core.internal.command.DbMigrate logSummary
+INFORMAÇÕES: Successfully applied 1 migration to schema "PUBLIC", now at version v1 (execution time 00:00.004s)
 ]]></system-err>
   </testcase>
 </testsuite>

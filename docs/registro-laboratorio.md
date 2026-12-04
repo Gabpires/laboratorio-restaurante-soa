@@ -1,5 +1,9 @@
 # Registro do laboratório
 
+## 04/12/2026 — Atualização do runtime Java
+
+O projeto Maven `restaurante-soap` foi atualizado para compilar e executar em Java 25, a versão LTS mais recente. O JDK Temurin 25.0.4.1 já estava instalado; os módulos Eclipse e a configuração Maven foram alinhados a essa versão. Para builds Maven no terminal, configure `JAVA_HOME` para o JDK 25, pois `maven.compiler.release` define o bytecode-alvo, mas não seleciona o JDK usado pelo Maven.
+
 ## 30/11/2026 — Verificação do Tomcat e do WSDL de mesas
 
 A verificação do projeto Maven `restaurante-soap` foi feita no Eclipse, com Java 17 e Apache Tomcat 10.1.61. O build Maven exibiu `BUILD SUCCESS` e o console do Tomcat identificou o conector HTTP `http-nio-8081`.

@@ -1,4 +1,4 @@
 -------------------------------------------------------------------------------
 Test set: br.edu.soa.restaurante.aplicacao.RestauranteTest
 -------------------------------------------------------------------------------
-Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.333 s -- in br.edu.soa.restaurante.aplicacao.RestauranteTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.828 s -- in br.edu.soa.restaurante.aplicacao.RestauranteTest

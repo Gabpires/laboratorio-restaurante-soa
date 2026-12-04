@@ -14,7 +14,7 @@ flowchart LR
         WS["Celular: cardápio SOAP"] -->|HTTP/JSON público| B["BFF Servlet no Tomcat"]
         S --> US["Casos de uso / aplicação SOAP"]
         B --> US
-        US --> DS["Domínio puro Java 17"]
+        US --> DS["Domínio puro Java 25"]
         US --> PS["Porta Repositório / Sessão"]
         JS["JDBC + Flyway da versão SOAP"] -. implementa .-> PS
         JS --> DBS[("MySQL: restaurante_soap")]
@@ -24,7 +24,7 @@ flowchart LR
         T["Swagger UI / cliente HTTP: testes de pedidos"] -->|HTTP/JSON autenticado| R["Spring Boot REST"]
         WR["Celular: cardápio REST"] -->|HTTP/JSON público| R
         R --> UR["Casos de uso / aplicação REST"]
-        UR --> DR["Domínio puro Java 17"]
+        UR --> DR["Domínio puro Java 25"]
         UR --> PR["Porta Repositório / Sessão"]
         JR["JDBC + Flyway da versão REST"] -. implementa .-> PR
         JR --> DBR[("MySQL: restaurante_rest")]
